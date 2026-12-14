@@ -37,3 +37,12 @@ Pełny PDF nie znajduje się w repozytorium ani w publicznych zasobach strony. N
 - `.devcontainer/devcontainer.json` — środowisko Codespaces (Node.js 22)
 
 Strona zawiera sekcje: hero, problem, rozwiązanie, spis tematów, podgląd narzędzi, korzyści, grupa docelowa, oferta, FAQ i stopkę. Nie zawiera fikcyjnych opinii ani działającej płatności.
+
+
+## GitHub Pages
+
+Dodano workflow `.github/workflows/pages.yml`, który publikuje stronę po pushu do gałęzi `main`.
+
+Aby włączyć publikację w repozytorium: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Po pierwszym uruchomieniu workflow adres strony pojawi się w sekcji Pages i w zakładce Actions.
+
+Strona jest zbudowana z HTML i CSS; okładka e-booka jest makietą CSS, a nie wygenerowanym plikiem graficznym.
