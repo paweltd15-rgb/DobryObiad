@@ -1,0 +1,13 @@
+{
+  "name": "dobryobiad-ebook-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Polska strona sprzedażowa e-booka Rozszerzanie diety",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "node -e \"console.log('Statyczna strona gotowa do publikacji')\""
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
