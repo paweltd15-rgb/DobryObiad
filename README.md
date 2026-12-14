@@ -1,20 +1,39 @@
-# DobryObiad
+# DobryObiad — strona sprzedażowa e-booka
 
-Projekt DobryObiad — przygotowane środowisko GitHub Codespaces.
+Responsywna, statyczna strona sprzedażowa polskiego e-booka „Rozszerzanie diety”.
 
-## Środowisko
+## Uruchomienie lokalne / Codespaces
 
-- Node.js 22 (Debian Bookworm)
-- Git
-- Visual Studio Code: ESLint i Prettier
-- Przekierowane porty: 3000 i 5173
+```bash
+npm install
+npm start
+```
 
-## Uruchomienie
+Otwórz port 3000.
 
-1. Otwórz repozytorium na GitHubie.
-2. Wybierz **Code → Codespaces → Create codespace on main**.
-3. Po uruchomieniu terminal będzie gotowy do pracy z Node.js.
+## Publikacja w Netlify
 
-Repozytorium było puste, dlatego konfiguracja przygotowuje środowisko, ale nie zakłada jeszcze konkretnego frameworka ani nie tworzy funkcjonalności aplikacji.
+- Połącz repozytorium z Netlify.
+- Build command: `npm run build`
+- Publish directory: `.`
 
-Gdy dodasz projekt Node.js, zainstaluj zależności poleceniem `npm install` i uruchom go skryptem z `package.json`.
+Konfiguracja znajduje się w `netlify.toml`.
+
+## Przed uruchomieniem sprzedaży — wymagane uzupełnienia
+
+1. Ustaw rzeczywistą cenę w sekcji „Oferta” w `index.html`.
+2. Skonfiguruj produkt na Naffy, Easycart lub innej platformie, która obsługuje płatność i automatyczne dostarczenie PDF.
+3. W kodzie obsługi przycisku `#buy` zastąp demonstracyjny komunikat przekierowaniem do prawdziwego linku koszyka.
+4. Uzupełnij dane sprzedawcy, kontakt, regulamin, politykę prywatności oraz informacje konsumenckie.
+5. Sprawdź wymagania prawne i podatkowe przed publikacją.
+
+Pełny PDF nie znajduje się w repozytorium ani w publicznych zasobach strony. Nie umieszczaj go w katalogu witryny — dostarczaj go wyłącznie przez platformę sprzedażową po opłaceniu zamówienia.
+
+## Zawartość
+
+- `index.html` — kompletny landing page w języku polskim
+- `assets/leaf-pattern.svg` — autorska ilustracja botaniczna
+- `netlify.toml` — konfiguracja publikacji
+- `.devcontainer/devcontainer.json` — środowisko Codespaces (Node.js 22)
+
+Strona zawiera sekcje: hero, problem, rozwiązanie, spis tematów, podgląd narzędzi, korzyści, grupa docelowa, oferta, FAQ i stopkę. Nie zawiera fikcyjnych opinii ani działającej płatności.
